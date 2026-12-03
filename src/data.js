@@ -32,6 +32,29 @@ export const hero = {
 
 export const projects = [
   {
+    title: 'LoColoco',
+    description:
+      'Aplicación web para redistribuir mobiliario sobre planos de viviendas existentes, con editor 2D/3D, optimización geométrica y comparación de alternativas versionadas.',
+    tech: ['Angular', 'TypeScript', 'FastAPI', 'PostgreSQL', 'OR-Tools', 'Shapely', 'Three.js'],
+    status: 'Beta pública',
+    slug: 'locoloco',
+    link: 'https://lo-coloco.vercel.app/',
+    detail: '/proyectos/locoloco',
+    github: 'https://github.com/Daniel-Zarco/LoColoco',
+    demo: 'https://lo-coloco.vercel.app/',
+    demoLabel: 'Ver proyecto',
+    about:
+      'LoColoco permite redistribuir el mobiliario de una vivienda sobre un plano existente. Combina un editor 2D/3D con un motor geométrico y de optimización que genera alternativas, las valida y permite compararlas y versionarlas.',
+    features: [
+      'Editor de planos 2D con edición local de mobiliario.',
+      'Optimización de espacios mediante CP-SAT y validación geométrica.',
+      'Intercambio de mobiliario entre dos habitaciones.',
+      'Comparación de alternativas en 2D y 3D.',
+      'Visualización 3D con Three.js.',
+      'Versionado inmutable de planos.',
+    ],
+  },
+  {
     title: 'MiCarro',
     description:
       'Aplicación web full-stack para gestionar la compra de forma sencilla, con productos, favoritos y funcionalidades orientadas a organizar y facilitar la cesta de la compra.',

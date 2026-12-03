@@ -10,6 +10,7 @@ import Proyectos from './pages/Proyectos';
 import ProyectoDetalle from './pages/ProyectoDetalle';
 import MiCarroCaseStudy from './pages/MiCarroCaseStudy';
 import TodoF1CaseStudy from './pages/TodoF1CaseStudy';
+import LoColocoCaseStudy from './pages/LoColocoCaseStudy';
 import Tecnologias from './pages/Tecnologias';
 import './App.css';
 
@@ -58,6 +59,7 @@ export default function App() {
               <Route path="/proyectos" element={<Proyectos />} />
               <Route path="/proyectos/micarro" element={<MiCarroCaseStudy />} />
               <Route path="/proyectos/todof1" element={<TodoF1CaseStudy />} />
+              <Route path="/proyectos/locoloco" element={<LoColocoCaseStudy />} />
               <Route path="/proyectos/:slug" element={<ProyectoDetalle />} />
               <Route path="/tecnologias" element={<Tecnologias />} />
             </Route>

@@ -2646,6 +2646,10 @@
   line-height: 1.65;
 }
 
+.mc-motor-flow.mc-engine-flow {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .mc-motor-text {
   color: var(--color-text);
   font-size: 1rem;
@@ -2662,6 +2666,10 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(2rem, 4vw, 4rem);
+}
+
+.mc-dev-grid.mc-dev-grid--four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .mc-dev-col h3 {
@@ -2727,8 +2735,17 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .mc-motor-flow.mc-engine-flow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .mc-dev-grid {
     grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .mc-dev-grid.mc-dev-grid--four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 2.5rem;
   }
 }
@@ -2744,6 +2761,14 @@
   }
 
   .mc-motor-flow {
+    grid-template-columns: 1fr;
+  }
+
+  .mc-motor-flow.mc-engine-flow {
+    grid-template-columns: 1fr;
+  }
+
+  .mc-dev-grid.mc-dev-grid--four {
     grid-template-columns: 1fr;
   }
 
@@ -2789,6 +2814,11 @@
 
 .mc .mc-motor-text {
   margin-top: 2.25rem;
+}
+
+.mc .mc-motor-text.mc-engine-intro {
+  margin-top: 0;
+  margin-bottom: 1.75rem;
 }
 
 @media (max-width: 768px) {

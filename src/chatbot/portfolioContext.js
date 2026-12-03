@@ -46,9 +46,16 @@ const allSkills = [...Object.values(skills).flat(), ...hero.stack];
 const flatSkills = [...new Set(allSkills.map((item) => normalize(item)))];
 
 const todoF1Project = projects.find((p) => p.title === 'TodoF1');
+const loColocoProject = projects.find((p) => p.slug === 'locoloco');
 
 function projectDetail(question) {
   const map = [
+    {
+      keys: ['locoloco', 'lo coloco', 'lo-coloco', 'redistribucion de mobiliario', 'editor de planos'],
+      answer: loColocoProject
+        ? `LoColoco: ${loColocoProject.description} Stack: ${loColocoProject.tech.join(', ')}.`
+        : 'LoColoco es una aplicación web para redistribuir mobiliario sobre planos de vivienda existentes.',
+    },
     {
       keys: ['todof1', 'todo f1', 'el proyecto de formula', 'proyecto de f1', ' de f1'],
       answer: todoF1Project

@@ -17,6 +17,7 @@ const PAGE_LABELS = {
   ...Object.fromEntries(navLinks.map((l) => [l.href, l.label])),
   '/proyectos/micarro': 'MiCarro',
   '/proyectos/todof1': 'TodoF1',
+  '/proyectos/locoloco': 'LoColoco',
 };
 
 const ENTER_MS = 520;
