@@ -34,8 +34,8 @@ export const projects = [
   {
     title: 'LoColoco',
     description:
-      'Aplicación web para redistribuir mobiliario sobre planos de viviendas existentes, con editor 2D/3D, optimización geométrica y comparación de alternativas versionadas.',
-    tech: ['Angular', 'TypeScript', 'FastAPI', 'PostgreSQL', 'OR-Tools', 'Shapely', 'Three.js'],
+      'Aplicación Full Stack para la redistribución y optimización de mobiliario sobre planos de viviendas existentes, con edición interactiva, visualización 2D/3D y generación de distribuciones alternativas mediante algoritmos de optimización geométrica.',
+    tech: ['Python', 'Angular', 'TypeScript', 'FastAPI', 'PostgreSQL', 'OR-Tools', 'Shapely', 'Three.js', 'Docker'],
     status: 'Beta pública',
     slug: 'locoloco',
     link: 'https://lo-coloco.vercel.app/',
