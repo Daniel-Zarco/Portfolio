@@ -3283,3 +3283,12 @@
     transition: none;
   }
 }
+
+/* ---------- LoColoco: galería con capturas propias ---------- */
+.mc-gallery--locoloco .mc-gallery-frame {
+  aspect-ratio: 16 / 9;
+}
+
+.mc-gallery--locoloco .mc-gallery-picture {
+  animation-duration: 0.25s;
+}

@@ -24,6 +24,12 @@ const makePlaceholder = (width, height) =>
 const PLACEHOLDER_DESKTOP = makePlaceholder(1600, 900);
 const PLACEHOLDER_MOBILE = makePlaceholder(800, 1000);
 
+const LOCOLOCO_SHOTS = '/project-previews/locoloco';
+const shot = (name) => ({
+  desktop: `${LOCOLOCO_SHOTS}/${name}`,
+  mobile: `${LOCOLOCO_SHOTS}/${name}`,
+});
+
 function ProjectPicture({
   desktop,
   mobile,
@@ -79,12 +85,23 @@ function ProjectGallery({ shots, index, direction, onNavigate, alt }) {
     );
   }
 
+  if (shots.length === 1) {
+    return (
+      <ProjectPicture
+        desktop={shots[0].desktop}
+        mobile={shots[0].mobile}
+        alt={alt}
+        compact
+      />
+    );
+  }
+
   const total = shots.length;
   const current = shots[index];
   const multiple = total > 1;
 
   return (
-    <div className={`mc-gallery${multiple ? ' is-multiple' : ''}`}>
+    <div className={`mc-gallery mc-gallery--locoloco${multiple ? ' is-multiple' : ''}`}>
       <div className="mc-gallery-frame">
         {multiple && (
           <button
@@ -153,37 +170,37 @@ const features = [
     n: '01',
     title: 'Editor de planos 2D',
     text: 'Edición local de mobiliario sobre SVG: selección, arrastre con ajuste, rotación en pasos de 90°, bloqueo, medidas, undo/redo, zoom y pan.',
-    shots: [],
+    shots: [shot('2D.png')],
   },
   {
     n: '02',
     title: 'Optimización de espacios',
     text: 'Generación de hasta tres distribuciones alternativas mediante CP-SAT, con restricciones geométricas, scoring determinista y diversidad configurable.',
-    shots: [],
+    shots: [shot('ReDistr.png')],
   },
   {
     n: '03',
     title: 'Intercambio de mobiliario',
     text: 'Modo swap para intercambiar el mobiliario móvil entre dos habitaciones, comprobando capacidad, compatibilidad y validación geométrica.',
-    shots: [],
+    shots: [shot('Change.png')],
   },
   {
     n: '04',
     title: 'Comparación de alternativas',
     text: 'Comparador 2D y 3D del plano original frente a las propuestas, con diferencias de movimiento, puntuaciones y diagnósticos.',
-    shots: [],
+    shots: [shot('Visualizar.png'), shot('Visualizar2.png'), shot('Visualizar3.png')],
   },
   {
     n: '05',
     title: 'Visualización 3D',
     text: 'Visor Three.js con mobiliario procedural, materiales, paredes inteligentes, cámara isométrica o cenital y edición interactiva.',
-    shots: [],
+    shots: [shot('3D.png')],
   },
   {
     n: '06',
     title: 'Versionado de planos',
     text: 'Versiones inmutables, historial, guardado con control de conflicto y aceptación de una alternativa como nueva versión del plano.',
-    shots: [],
+    shots: [shot('Versiones.png')],
   },
 ];
 
@@ -476,10 +493,12 @@ export default function LoColocoCaseStudy() {
           </h2>
           <div data-reveal>
             <ProjectPicture
+              desktop={`${LOCOLOCO_SHOTS}/Principal.png`}
+              mobile={`${LOCOLOCO_SHOTS}/Principal.png`}
               alt="Captura de la aplicación LoColoco"
               label="Vista previa"
-              title="Capturas en preparación"
-              meta="Desktop y móvil · Próximamente"
+              title="Captura pendiente"
+              meta="Desktop y móvil"
             />
           </div>
         </div>
